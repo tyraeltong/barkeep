@@ -1,0 +1,58 @@
+.map-container {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.map-no-pins {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+.map-popup {
+  min-width: 180px;
+  max-width: 240px;
+}
+
+.map-popup strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.map-popup__meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: #666;
+}
+
+.map-popup__address {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.map-popup__notes {
+  font-size: 12px;
+  color: #444;
+  margin: 6px 0;
+  line-height: 1.4;
+}
+
+.map-popup__actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
